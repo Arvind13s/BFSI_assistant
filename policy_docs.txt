@@ -1,0 +1,44 @@
+*** BANK LOAN POLICY DOCUMENT - 2026 ***
+
+1. HOME LOAN POLICY
+   - Interest Rate: 
+     * Salaried Employees: 8.50% p.a.
+     * Self-Employed: 9.00% p.a.
+   - Maximum Tenure: 30 years.
+   - Eligibility: Minimum monthly net income of INR 25,000.
+   - Processing Fee: 0.50% of the loan amount (Max INR 10,000).
+   - Pre-payment Penalty: 
+     * Floating Rate Loans: 0% (Nil).
+     * Fixed Rate Loans: 2% of principal outstanding if closed within 6 months.
+
+2. CAR LOAN POLICY
+   - Interest Rate:
+     * New Cars (Tenure up to 3 years): 9.25% p.a.
+     * New Cars (Tenure 3-7 years): 9.50% p.a.
+     * Used Cars: 12.50% p.a. fixed rate.
+   - Maximum Tenure: 7 years.
+   - Funding: Up to 90% of the ex-showroom price.
+   - Down Payment: Minimum 10% of on-road price required.
+   - Foreclosure Charge: 5% of principal outstanding if closed before tenure ends.
+
+3. PERSONAL LOAN POLICY
+   - Interest Rate: Ranges from 10.99% to 15.00% p.a. based on CIBIL score.
+   - Minimum Loan Amount: INR 50,000.
+   - Maximum Loan Amount: INR 40 Lakhs.
+   - Tenure: 12 months to 60 months (5 years).
+   - Eligibility: 
+     * Age: 21 to 60 years.
+     * Minimum Work Experience: 2 years total, with 1 year in current organization.
+   - Late Payment Penalty: 2% per month on the overdue EMI amount.
+
+4. GOLD LOAN POLICY
+   - Interest Rate: 7.50% p.a. (Flat rate).
+   - Loan to Value (LTV): 75% of the market value of gold pledged.
+   - Tenure: Maximum 24 months.
+   - Repayment Mode: Bullet repayment (pay interest monthly, principal at maturity) or EMI.
+   - Processing Fee: 1% of the loan amount.
+
+5. GENERAL BANKING POLICIES
+   - Customer Care Number: 1800-123-4567 (Available 24/7).
+   - Missed EMI: A missed EMI attracts a bounce charge of INR 500 + GST.
+   - KYC Requirements: PAN Card and Aadhaar Card are mandatory for all loans above INR 50,000.

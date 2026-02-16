@@ -1,0 +1,1002 @@
+[
+    {
+        "instruction": "Check loan eligibility",
+        "input": "What is the minimum salary for a Home Loan?",
+        "output": "To be eligible for a Home Loan, you generally need a minimum monthly net income of $25,000 (metro) or $20,000 (non-metro). Specific eligibility may vary based on your credit score."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "charges for missed payment",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "interest rate for Education Loan",
+        "output": "The current interest rate for a Education Loan starts at 10.0% per annum for salaried individuals and 11.0% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "penalty for late EMI payment on Personal Loan",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "how do i contact support?",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "Check loan eligibility",
+        "input": "eligibility criteria for Car Loan",
+        "output": "To be eligible for a Car Loan, you generally need a minimum monthly net income of $25,000 (metro) or $20,000 (non-metro). Specific eligibility may vary based on your credit score."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "customer care number for Home Loan",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "helpline for Personal Loan issues",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "helpline for Personal Loan issues",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "penalty for late EMI payment on Personal Loan",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "interest rate for Home Loan",
+        "output": "The current interest rate for a Home Loan starts at 8.5% per annum for salaried individuals and 9.0% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "how much interest do you charge on Car Loan?",
+        "output": "The current interest rate for a Car Loan starts at 9.25% per annum for salaried individuals and 10.0% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "penalty for late EMI payment on Home Loan",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "Check loan eligibility",
+        "input": "What is the minimum salary for a Personal Loan?",
+        "output": "To be eligible for a Personal Loan, you generally need a minimum monthly net income of $25,000 (metro) or $20,000 (non-metro). Specific eligibility may vary based on your credit score."
+    },
+    {
+        "instruction": "Check loan eligibility",
+        "input": "Am I eligible for a Car Loan with a salary of 15k?",
+        "output": "To be eligible for a Car Loan, you generally need a minimum monthly net income of $25,000 (metro) or $20,000 (non-metro). Specific eligibility may vary based on your credit score."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "What is the current interest rate for Gold Loan?",
+        "output": "The current interest rate for a Gold Loan starts at 7.5% per annum for salaried individuals and 8.5% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "Check loan eligibility",
+        "input": "Am I eligible for a Home Loan with a salary of 80000?",
+        "output": "To be eligible for a Home Loan, you generally need a minimum monthly net income of $25,000 (metro) or $20,000 (non-metro). Specific eligibility may vary based on your credit score."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "I want to speak to an agent about Gold Loan",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "I want to speak to an agent about Gold Loan",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "penalty for late EMI payment on Car Loan",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "how much interest do you charge on Personal Loan?",
+        "output": "The current interest rate for a Personal Loan starts at 10.5% per annum for salaried individuals and 11.5% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "helpline for Home Loan issues",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "Tell me the rates for Education Loan",
+        "output": "The current interest rate for a Education Loan starts at 10.0% per annum for salaried individuals and 11.0% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "I want to speak to an agent about Education Loan",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "Check loan eligibility",
+        "input": "eligibility criteria for Car Loan",
+        "output": "To be eligible for a Car Loan, you generally need a minimum monthly net income of $25,000 (metro) or $20,000 (non-metro). Specific eligibility may vary based on your credit score."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "helpline for Car Loan issues",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "penalty for late EMI payment on Home Loan",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "Check loan eligibility",
+        "input": "eligibility criteria for Gold Loan",
+        "output": "To be eligible for a Gold Loan, you generally need a minimum monthly net income of $25,000 (metro) or $20,000 (non-metro). Specific eligibility may vary based on your credit score."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "charges for missed payment",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "I want to speak to an agent about Car Loan",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "Tell me the rates for Personal Loan",
+        "output": "The current interest rate for a Personal Loan starts at 10.5% per annum for salaried individuals and 11.5% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "I bounced my check for Gold Loan, what is the charge?",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "how do i contact support?",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "penalty for late EMI payment on Car Loan",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "customer care number for Personal Loan",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "Check loan eligibility",
+        "input": "eligibility criteria for Personal Loan",
+        "output": "To be eligible for a Personal Loan, you generally need a minimum monthly net income of $25,000 (metro) or $20,000 (non-metro). Specific eligibility may vary based on your credit score."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "I bounced my check for Gold Loan, what is the charge?",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "What happens if I miss my EMI for Education Loan?",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "helpline for Gold Loan issues",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "Check loan eligibility",
+        "input": "eligibility criteria for Personal Loan",
+        "output": "To be eligible for a Personal Loan, you generally need a minimum monthly net income of $25,000 (metro) or $20,000 (non-metro). Specific eligibility may vary based on your credit score."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "how do i contact support?",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "Check loan eligibility",
+        "input": "What is the minimum salary for a Education Loan?",
+        "output": "To be eligible for a Education Loan, you generally need a minimum monthly net income of $25,000 (metro) or $20,000 (non-metro). Specific eligibility may vary based on your credit score."
+    },
+    {
+        "instruction": "Check loan eligibility",
+        "input": "How much do I need to earn to get a Home Loan?",
+        "output": "To be eligible for a Home Loan, you generally need a minimum monthly net income of $25,000 (metro) or $20,000 (non-metro). Specific eligibility may vary based on your credit score."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "how much interest do you charge on Home Loan?",
+        "output": "The current interest rate for a Home Loan starts at 8.5% per annum for salaried individuals and 9.0% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "Check loan eligibility",
+        "input": "How much do I need to earn to get a Home Loan?",
+        "output": "To be eligible for a Home Loan, you generally need a minimum monthly net income of $25,000 (metro) or $20,000 (non-metro). Specific eligibility may vary based on your credit score."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "helpline for Education Loan issues",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "I bounced my check for Home Loan, what is the charge?",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "What happens if I miss my EMI for Home Loan?",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "What is the current interest rate for Car Loan?",
+        "output": "The current interest rate for a Car Loan starts at 9.25% per annum for salaried individuals and 10.0% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "how much interest do you charge on Gold Loan?",
+        "output": "The current interest rate for a Gold Loan starts at 7.5% per annum for salaried individuals and 8.5% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "how do i contact support?",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "customer care number for Home Loan",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "Check loan eligibility",
+        "input": "Am I eligible for a Education Loan with a salary of 15k?",
+        "output": "To be eligible for a Education Loan, you generally need a minimum monthly net income of $25,000 (metro) or $20,000 (non-metro). Specific eligibility may vary based on your credit score."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "interest rate for Education Loan",
+        "output": "The current interest rate for a Education Loan starts at 10.0% per annum for salaried individuals and 11.0% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "Check loan eligibility",
+        "input": "eligibility criteria for Education Loan",
+        "output": "To be eligible for a Education Loan, you generally need a minimum monthly net income of $25,000 (metro) or $20,000 (non-metro). Specific eligibility may vary based on your credit score."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "What is the current interest rate for Education Loan?",
+        "output": "The current interest rate for a Education Loan starts at 10.0% per annum for salaried individuals and 11.0% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "charges for missed payment",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "how much interest do you charge on Home Loan?",
+        "output": "The current interest rate for a Home Loan starts at 8.5% per annum for salaried individuals and 9.0% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "What is the current interest rate for Gold Loan?",
+        "output": "The current interest rate for a Gold Loan starts at 7.5% per annum for salaried individuals and 8.5% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "What happens if I miss my EMI for Personal Loan?",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "I want to speak to an agent about Car Loan",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "how much interest do you charge on Home Loan?",
+        "output": "The current interest rate for a Home Loan starts at 8.5% per annum for salaried individuals and 9.0% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "Check loan eligibility",
+        "input": "What is the minimum salary for a Education Loan?",
+        "output": "To be eligible for a Education Loan, you generally need a minimum monthly net income of $25,000 (metro) or $20,000 (non-metro). Specific eligibility may vary based on your credit score."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "I want to speak to an agent about Education Loan",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "how much interest do you charge on Education Loan?",
+        "output": "The current interest rate for a Education Loan starts at 10.0% per annum for salaried individuals and 11.0% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "penalty for late EMI payment on Gold Loan",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "What happens if I miss my EMI for Home Loan?",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "how much interest do you charge on Gold Loan?",
+        "output": "The current interest rate for a Gold Loan starts at 7.5% per annum for salaried individuals and 8.5% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "charges for missed payment",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "how much interest do you charge on Personal Loan?",
+        "output": "The current interest rate for a Personal Loan starts at 10.5% per annum for salaried individuals and 11.5% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "Check loan eligibility",
+        "input": "Am I eligible for a Gold Loan with a salary of 15k?",
+        "output": "To be eligible for a Gold Loan, you generally need a minimum monthly net income of $25,000 (metro) or $20,000 (non-metro). Specific eligibility may vary based on your credit score."
+    },
+    {
+        "instruction": "Check loan eligibility",
+        "input": "Am I eligible for a Education Loan with a salary of 80000?",
+        "output": "To be eligible for a Education Loan, you generally need a minimum monthly net income of $25,000 (metro) or $20,000 (non-metro). Specific eligibility may vary based on your credit score."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "What happens if I miss my EMI for Personal Loan?",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "Check loan eligibility",
+        "input": "eligibility criteria for Home Loan",
+        "output": "To be eligible for a Home Loan, you generally need a minimum monthly net income of $25,000 (metro) or $20,000 (non-metro). Specific eligibility may vary based on your credit score."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "What is the current interest rate for Car Loan?",
+        "output": "The current interest rate for a Car Loan starts at 9.25% per annum for salaried individuals and 10.0% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "penalty for late EMI payment on Education Loan",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "how much interest do you charge on Personal Loan?",
+        "output": "The current interest rate for a Personal Loan starts at 10.5% per annum for salaried individuals and 11.5% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "Check loan eligibility",
+        "input": "What is the minimum salary for a Home Loan?",
+        "output": "To be eligible for a Home Loan, you generally need a minimum monthly net income of $25,000 (metro) or $20,000 (non-metro). Specific eligibility may vary based on your credit score."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "customer care number for Gold Loan",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "I bounced my check for Car Loan, what is the charge?",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "helpline for Personal Loan issues",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "helpline for Gold Loan issues",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "What is the current interest rate for Personal Loan?",
+        "output": "The current interest rate for a Personal Loan starts at 10.5% per annum for salaried individuals and 11.5% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "Tell me the rates for Home Loan",
+        "output": "The current interest rate for a Home Loan starts at 8.5% per annum for salaried individuals and 9.0% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "how much interest do you charge on Home Loan?",
+        "output": "The current interest rate for a Home Loan starts at 8.5% per annum for salaried individuals and 9.0% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "charges for missed payment",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "customer care number for Personal Loan",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "how much interest do you charge on Education Loan?",
+        "output": "The current interest rate for a Education Loan starts at 10.0% per annum for salaried individuals and 11.0% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "how much interest do you charge on Gold Loan?",
+        "output": "The current interest rate for a Gold Loan starts at 7.5% per annum for salaried individuals and 8.5% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "Tell me the rates for Gold Loan",
+        "output": "The current interest rate for a Gold Loan starts at 7.5% per annum for salaried individuals and 8.5% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "Tell me the rates for Gold Loan",
+        "output": "The current interest rate for a Gold Loan starts at 7.5% per annum for salaried individuals and 8.5% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "charges for missed payment",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "interest rate for Personal Loan",
+        "output": "The current interest rate for a Personal Loan starts at 10.5% per annum for salaried individuals and 11.5% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "Check loan eligibility",
+        "input": "What is the minimum salary for a Home Loan?",
+        "output": "To be eligible for a Home Loan, you generally need a minimum monthly net income of $25,000 (metro) or $20,000 (non-metro). Specific eligibility may vary based on your credit score."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "Tell me the rates for Personal Loan",
+        "output": "The current interest rate for a Personal Loan starts at 10.5% per annum for salaried individuals and 11.5% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "Check loan eligibility",
+        "input": "eligibility criteria for Car Loan",
+        "output": "To be eligible for a Car Loan, you generally need a minimum monthly net income of $25,000 (metro) or $20,000 (non-metro). Specific eligibility may vary based on your credit score."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "What happens if I miss my EMI for Car Loan?",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "interest rate for Home Loan",
+        "output": "The current interest rate for a Home Loan starts at 8.5% per annum for salaried individuals and 9.0% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "customer care number for Personal Loan",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "how do i contact support?",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "how do i contact support?",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "how do i contact support?",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "Check loan eligibility",
+        "input": "Am I eligible for a Gold Loan with a salary of 1 lakh?",
+        "output": "To be eligible for a Gold Loan, you generally need a minimum monthly net income of $25,000 (metro) or $20,000 (non-metro). Specific eligibility may vary based on your credit score."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "What happens if I miss my EMI for Education Loan?",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "I bounced my check for Personal Loan, what is the charge?",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "how do i contact support?",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "penalty for late EMI payment on Car Loan",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "charges for missed payment",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "interest rate for Gold Loan",
+        "output": "The current interest rate for a Gold Loan starts at 7.5% per annum for salaried individuals and 8.5% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "I bounced my check for Education Loan, what is the charge?",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "What happens if I miss my EMI for Personal Loan?",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "customer care number for Gold Loan",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "interest rate for Gold Loan",
+        "output": "The current interest rate for a Gold Loan starts at 7.5% per annum for salaried individuals and 8.5% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "Check loan eligibility",
+        "input": "eligibility criteria for Personal Loan",
+        "output": "To be eligible for a Personal Loan, you generally need a minimum monthly net income of $25,000 (metro) or $20,000 (non-metro). Specific eligibility may vary based on your credit score."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "how do i contact support?",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "Check loan eligibility",
+        "input": "eligibility criteria for Education Loan",
+        "output": "To be eligible for a Education Loan, you generally need a minimum monthly net income of $25,000 (metro) or $20,000 (non-metro). Specific eligibility may vary based on your credit score."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "Tell me the rates for Education Loan",
+        "output": "The current interest rate for a Education Loan starts at 10.0% per annum for salaried individuals and 11.0% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "I bounced my check for Education Loan, what is the charge?",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "I want to speak to an agent about Education Loan",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "Check loan eligibility",
+        "input": "Am I eligible for a Home Loan with a salary of 50000?",
+        "output": "To be eligible for a Home Loan, you generally need a minimum monthly net income of $25,000 (metro) or $20,000 (non-metro). Specific eligibility may vary based on your credit score."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "charges for missed payment",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "What happens if I miss my EMI for Car Loan?",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "Check loan eligibility",
+        "input": "What is the minimum salary for a Gold Loan?",
+        "output": "To be eligible for a Gold Loan, you generally need a minimum monthly net income of $25,000 (metro) or $20,000 (non-metro). Specific eligibility may vary based on your credit score."
+    },
+    {
+        "instruction": "Check loan eligibility",
+        "input": "Am I eligible for a Car Loan with a salary of 25k?",
+        "output": "To be eligible for a Car Loan, you generally need a minimum monthly net income of $25,000 (metro) or $20,000 (non-metro). Specific eligibility may vary based on your credit score."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "interest rate for Gold Loan",
+        "output": "The current interest rate for a Gold Loan starts at 7.5% per annum for salaried individuals and 8.5% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "helpline for Personal Loan issues",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "penalty for late EMI payment on Home Loan",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "helpline for Education Loan issues",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "customer care number for Personal Loan",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "interest rate for Education Loan",
+        "output": "The current interest rate for a Education Loan starts at 10.0% per annum for salaried individuals and 11.0% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "customer care number for Car Loan",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "helpline for Home Loan issues",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "Check loan eligibility",
+        "input": "What is the minimum salary for a Home Loan?",
+        "output": "To be eligible for a Home Loan, you generally need a minimum monthly net income of $25,000 (metro) or $20,000 (non-metro). Specific eligibility may vary based on your credit score."
+    },
+    {
+        "instruction": "Check loan eligibility",
+        "input": "How much do I need to earn to get a Gold Loan?",
+        "output": "To be eligible for a Gold Loan, you generally need a minimum monthly net income of $25,000 (metro) or $20,000 (non-metro). Specific eligibility may vary based on your credit score."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "I bounced my check for Personal Loan, what is the charge?",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "I bounced my check for Car Loan, what is the charge?",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "I want to speak to an agent about Gold Loan",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "Check loan eligibility",
+        "input": "Am I eligible for a Education Loan with a salary of 50000?",
+        "output": "To be eligible for a Education Loan, you generally need a minimum monthly net income of $25,000 (metro) or $20,000 (non-metro). Specific eligibility may vary based on your credit score."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "Tell me the rates for Car Loan",
+        "output": "The current interest rate for a Car Loan starts at 9.25% per annum for salaried individuals and 10.0% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "Check loan eligibility",
+        "input": "What is the minimum salary for a Car Loan?",
+        "output": "To be eligible for a Car Loan, you generally need a minimum monthly net income of $25,000 (metro) or $20,000 (non-metro). Specific eligibility may vary based on your credit score."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "What is the current interest rate for Home Loan?",
+        "output": "The current interest rate for a Home Loan starts at 8.5% per annum for salaried individuals and 9.0% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "customer care number for Car Loan",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "Check loan eligibility",
+        "input": "How much do I need to earn to get a Education Loan?",
+        "output": "To be eligible for a Education Loan, you generally need a minimum monthly net income of $25,000 (metro) or $20,000 (non-metro). Specific eligibility may vary based on your credit score."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "penalty for late EMI payment on Personal Loan",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "I want to speak to an agent about Education Loan",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "What is the current interest rate for Home Loan?",
+        "output": "The current interest rate for a Home Loan starts at 8.5% per annum for salaried individuals and 9.0% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "helpline for Home Loan issues",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "customer care number for Education Loan",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "helpline for Gold Loan issues",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "penalty for late EMI payment on Education Loan",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "Tell me the rates for Education Loan",
+        "output": "The current interest rate for a Education Loan starts at 10.0% per annum for salaried individuals and 11.0% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "customer care number for Gold Loan",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "What is the current interest rate for Home Loan?",
+        "output": "The current interest rate for a Home Loan starts at 8.5% per annum for salaried individuals and 9.0% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "Check loan eligibility",
+        "input": "What is the minimum salary for a Gold Loan?",
+        "output": "To be eligible for a Gold Loan, you generally need a minimum monthly net income of $25,000 (metro) or $20,000 (non-metro). Specific eligibility may vary based on your credit score."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "Tell me the rates for Education Loan",
+        "output": "The current interest rate for a Education Loan starts at 10.0% per annum for salaried individuals and 11.0% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "Check loan eligibility",
+        "input": "How much do I need to earn to get a Personal Loan?",
+        "output": "To be eligible for a Personal Loan, you generally need a minimum monthly net income of $25,000 (metro) or $20,000 (non-metro). Specific eligibility may vary based on your credit score."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "charges for missed payment",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "charges for missed payment",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "charges for missed payment",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "Check loan eligibility",
+        "input": "How much do I need to earn to get a Car Loan?",
+        "output": "To be eligible for a Car Loan, you generally need a minimum monthly net income of $25,000 (metro) or $20,000 (non-metro). Specific eligibility may vary based on your credit score."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "how do i contact support?",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "What happens if I miss my EMI for Personal Loan?",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "interest rate for Personal Loan",
+        "output": "The current interest rate for a Personal Loan starts at 10.5% per annum for salaried individuals and 11.5% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "how much interest do you charge on Education Loan?",
+        "output": "The current interest rate for a Education Loan starts at 10.0% per annum for salaried individuals and 11.0% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "Check loan eligibility",
+        "input": "Am I eligible for a Education Loan with a salary of 1 lakh?",
+        "output": "To be eligible for a Education Loan, you generally need a minimum monthly net income of $25,000 (metro) or $20,000 (non-metro). Specific eligibility may vary based on your credit score."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "What is the current interest rate for Home Loan?",
+        "output": "The current interest rate for a Home Loan starts at 8.5% per annum for salaried individuals and 9.0% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "I want to speak to an agent about Personal Loan",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "What is the current interest rate for Education Loan?",
+        "output": "The current interest rate for a Education Loan starts at 10.0% per annum for salaried individuals and 11.0% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "What is the current interest rate for Personal Loan?",
+        "output": "The current interest rate for a Personal Loan starts at 10.5% per annum for salaried individuals and 11.5% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "Check loan eligibility",
+        "input": "Am I eligible for a Gold Loan with a salary of 50000?",
+        "output": "To be eligible for a Gold Loan, you generally need a minimum monthly net income of $25,000 (metro) or $20,000 (non-metro). Specific eligibility may vary based on your credit score."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "interest rate for Gold Loan",
+        "output": "The current interest rate for a Gold Loan starts at 7.5% per annum for salaried individuals and 8.5% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "I bounced my check for Gold Loan, what is the charge?",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "customer care number for Gold Loan",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "What is the current interest rate for Education Loan?",
+        "output": "The current interest rate for a Education Loan starts at 10.0% per annum for salaried individuals and 11.0% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "Check loan eligibility",
+        "input": "eligibility criteria for Personal Loan",
+        "output": "To be eligible for a Personal Loan, you generally need a minimum monthly net income of $25,000 (metro) or $20,000 (non-metro). Specific eligibility may vary based on your credit score."
+    },
+    {
+        "instruction": "Check loan eligibility",
+        "input": "What is the minimum salary for a Gold Loan?",
+        "output": "To be eligible for a Gold Loan, you generally need a minimum monthly net income of $25,000 (metro) or $20,000 (non-metro). Specific eligibility may vary based on your credit score."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "penalty for late EMI payment on Personal Loan",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "Check loan eligibility",
+        "input": "eligibility criteria for Education Loan",
+        "output": "To be eligible for a Education Loan, you generally need a minimum monthly net income of $25,000 (metro) or $20,000 (non-metro). Specific eligibility may vary based on your credit score."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "how do i contact support?",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "how much interest do you charge on Personal Loan?",
+        "output": "The current interest rate for a Personal Loan starts at 10.5% per annum for salaried individuals and 11.5% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "how much interest do you charge on Education Loan?",
+        "output": "The current interest rate for a Education Loan starts at 10.0% per annum for salaried individuals and 11.0% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "interest rate for Car Loan",
+        "output": "The current interest rate for a Car Loan starts at 9.25% per annum for salaried individuals and 10.0% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "penalty for late EMI payment on Home Loan",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "penalty for late EMI payment on Education Loan",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "Check loan eligibility",
+        "input": "eligibility criteria for Gold Loan",
+        "output": "To be eligible for a Gold Loan, you generally need a minimum monthly net income of $25,000 (metro) or $20,000 (non-metro). Specific eligibility may vary based on your credit score."
+    },
+    {
+        "instruction": "Check loan eligibility",
+        "input": "How much do I need to earn to get a Personal Loan?",
+        "output": "To be eligible for a Personal Loan, you generally need a minimum monthly net income of $25,000 (metro) or $20,000 (non-metro). Specific eligibility may vary based on your credit score."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "charges for missed payment",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "Check loan eligibility",
+        "input": "How much do I need to earn to get a Personal Loan?",
+        "output": "To be eligible for a Personal Loan, you generally need a minimum monthly net income of $25,000 (metro) or $20,000 (non-metro). Specific eligibility may vary based on your credit score."
+    },
+    {
+        "instruction": "Check loan eligibility",
+        "input": "What is the minimum salary for a Car Loan?",
+        "output": "To be eligible for a Car Loan, you generally need a minimum monthly net income of $25,000 (metro) or $20,000 (non-metro). Specific eligibility may vary based on your credit score."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "helpline for Car Loan issues",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "Tell me the rates for Gold Loan",
+        "output": "The current interest rate for a Gold Loan starts at 7.5% per annum for salaried individuals and 8.5% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "Tell me the rates for Home Loan",
+        "output": "The current interest rate for a Home Loan starts at 8.5% per annum for salaried individuals and 9.0% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "how do i contact support?",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "EMI & Repayment",
+        "input": "penalty for late EMI payment on Gold Loan",
+        "output": "A missed EMI payment attracts a late fee of $500 plus applicable taxes. It may also negatively impact your credit score. We recommend paying immediately via our app."
+    },
+    {
+        "instruction": "Check loan eligibility",
+        "input": "Am I eligible for a Home Loan with a salary of 1 lakh?",
+        "output": "To be eligible for a Home Loan, you generally need a minimum monthly net income of $25,000 (metro) or $20,000 (non-metro). Specific eligibility may vary based on your credit score."
+    },
+    {
+        "instruction": "Check loan eligibility",
+        "input": "Am I eligible for a Gold Loan with a salary of 25k?",
+        "output": "To be eligible for a Gold Loan, you generally need a minimum monthly net income of $25,000 (metro) or $20,000 (non-metro). Specific eligibility may vary based on your credit score."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "how do i contact support?",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "Tell me the rates for Car Loan",
+        "output": "The current interest rate for a Car Loan starts at 9.25% per annum for salaried individuals and 10.0% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "Check interest rates",
+        "input": "Tell me the rates for Gold Loan",
+        "output": "The current interest rate for a Gold Loan starts at 7.5% per annum for salaried individuals and 8.5% for self-employed applicants, subject to credit checks."
+    },
+    {
+        "instruction": "General Inquiry",
+        "input": "helpline for Education Loan issues",
+        "output": "You can reach our 24/7 customer support at 1800-123-4567. For lost cards or fraud, please press Option 1 immediately."
+    }
+]

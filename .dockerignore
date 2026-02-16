@@ -1,0 +1,20 @@
+# Ignore the virtual environment (This is usually the biggest culprit)
+venv/
+.venv/
+env/
+
+# Ignore git history
+.git/
+
+# Ignore VS Code settings
+.vscode/
+
+# Ignore cached python files
+__pycache__/
+*.pyc
+
+# Ignore any local model files you might have downloaded manually
+*.gguf
+*.bin
+models/
+.ollama/
