@@ -1,4 +1,4 @@
-# 🏦 BFSI AI Assistant (Local LLM + RAG)
+# 🏦 BFSI-Bank AI Assistant (Local LLM + RAG)
 
 A high-reliability AI Banking Assistant designed to answer customer queries about loans, EMIs, and policies without "hallucinating" fake rates.
 
